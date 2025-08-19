@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: simulation_pkg
+Version: 0.0.1
+Summary: Decision making package for RoboCup MSL
+Maintainer: arbaaz
+Maintainer-email: your.email@example.com
+License: TODO: License declaration
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

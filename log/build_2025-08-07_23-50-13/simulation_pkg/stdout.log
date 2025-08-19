@@ -1,0 +1,40 @@
+running egg_info
+writing ../../build/simulation_pkg/simulation_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/simulation_pkg/simulation_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/simulation_pkg/simulation_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/simulation_pkg/simulation_pkg.egg-info/requires.txt
+writing top-level names to ../../build/simulation_pkg/simulation_pkg.egg-info/top_level.txt
+reading manifest file '../../build/simulation_pkg/simulation_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/simulation_pkg/simulation_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying simulation_pkg/heat_maps.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/linear_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/joystick_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/keyboard_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/kinematic_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/robot_sim.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/__init__.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/decision_making.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/joystick_reader.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+copying simulation_pkg/multi_robot_kinematic_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+running install
+running install_lib
+copying /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg/decision_making.py -> /home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg
+byte-compiling /home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg/decision_making.py to decision_making.cpython-312.pyc
+running install_data
+copying resource/simulation_pkg -> /home/archit/DecisionModule/install/simulation_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg
+copying launch/decision.launch.py -> /home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/launch
+running install_egg_info
+removing '/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg-0.0.1-py3.12.egg-info' (and everything under it)
+Copying ../../build/simulation_pkg/simulation_pkg.egg-info to /home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg-0.0.1-py3.12.egg-info
+running install_scripts
+Installing bot_simulation script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing decision script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing joystick_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing keyboard_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing kinematic_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing linear_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+Installing multi_robot_kinematic_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+writing list of installed files to '/home/archit/DecisionModule/build/simulation_pkg/install.log'

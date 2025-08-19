@@ -1,0 +1,99 @@
+[01m[K/home/archit/DecisionModule/src/o2/src/Visualize.cpp:[m[K In member function ‘[01m[Kvoid Visualize::[01;32m[KvisualizeGame[m[K(std::vector<Point2D>&, Point2D&, int, double, std::vector<Point2D>&, Point2D&)[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/src/Visualize.cpp:179:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  179 |     for (int i = 0; [01;35m[Ki < obstacles.size()[m[K; i++) {
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:6[m[K:
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:[m[K In member function ‘[01m[Kvirtual double ValidityChecker::[01;32m[Kclearance[m[K(const ompl::base::State*) const[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:124:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  124 |         for (int i = 0; [01;35m[Ki < obstacles.size()[m[K; i++)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:137:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<PointWithRadius>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  137 |         if ([01;35m[Kcount == v.size()[m[K)
+      |             [01;35m[K~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:[m[K In function ‘[01m[Kstd::vector<Point2D>[01;32m[K plan[m[K(double, double, double, std::vector<Point2D>&, optimalPlanner, planningObjective, Point2D&, Point2D&, Point2D&)[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:339:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  339 |             for (int i = 1; [01;35m[Ki < x_values.size()[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:350:19:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist_now_fin[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  350 |             float [01;35m[Kdist_now_fin[m[K = sqrt((nowPos.x - finalPos.x) * (nowPos.x - finalPos.x) + (nowPos.y - finalPos.y) * (nowPos.y - finalPos.y));
+      |                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:250:133:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KballPos[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  250 | ve objectiveType, Point2D &nowPos, Point2D &finalPos, [01;35m[KPoint2D &ballPos[m[K)
+      |                                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:[m[K In function ‘[01m[Kint[01;32m[K findclosestpoint[m[K(std::vector<Point2D>&, Point2D&)[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:53:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   53 |     for (int i = 0; [01;35m[Ki < targetPos.size()[m[K; i++) // excluding last point and start
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:[m[K In member function ‘[01m[Kvoid ListenerNode::[01;32m[Klistening[m[K()[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:193:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  193 |         for (int i = 0; [01;35m[Ki < targetPos.size()[m[K && flag == 0; i++)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:[m[K In member function ‘[01m[Kvoid ListenerNode::[01;32m[Kpublish_next_point[m[K(std::vector<Point2D>&, Point2D&)[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:295:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  295 |             if ([01;35m[Kidx + 2 == path.size() - 1[m[K && idx + 1 != path.size() - 1)
+      |                 [01;35m[K~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:295:55:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  295 |             if (idx + 2 == path.size() - 1 && [01;35m[Kidx + 1 != path.size() - 1[m[K)
+      |                                               [01;35m[K~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:297:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kangle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  297 |                 double [01;35m[Kangle[m[K = atan2((y1 - path[idx].y), (x1 - path[idx].x));
+      |                        [01;35m[K^~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:306:32:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  306 |             if (idx > 0 && [01;35m[Kidx < path.size()[m[K)
+      |                            [01;35m[K~~~~^~~~~~~~~~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:29:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kx1[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {[01;35m[Kx1[m[K, y1, theta, vx, vy, omega, speed, idx, path.size(),x0, y0};
+      |                             [01;35m[K^~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:29:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kx1[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:33:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ky1[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, [01;35m[Ky1[m[K, theta, vx, vy, omega, speed, idx, path.size(),x0, y0};
+      |                                 [01;35m[K^~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:33:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ky1[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:37:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ktheta[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, y1, [01;35m[Ktheta[m[K, vx, vy, omega, speed, idx, path.size(),x0, y0};
+      |                                     [01;35m[K^~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:37:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ktheta[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kvx[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, y1, theta, [01;35m[Kvx[m[K, vy, omega, speed, idx, path.size(),x0, y0};
+      |                                            [01;35m[K^~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:44:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kvx[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:48:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kvy[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, y1, theta, vx, [01;35m[Kvy[m[K, omega, speed, idx, path.size(),x0, y0};
+      |                                                [01;35m[K^~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:48:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kvy[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:52:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Komega[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, y1, theta, vx, vy, [01;35m[Komega[m[K, speed, idx, path.size(),x0, y0};
+      |                                                    [01;35m[K^~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:52:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Komega[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:59:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kspeed[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |             message.data = {x1, y1, theta, vx, vy, omega, [01;35m[Kspeed[m[K, idx, path.size(),x0, y0};
+      |                                                           [01;35m[K^~~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:59:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kspeed[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:66:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kidx[m[K’ from ‘[01m[Kint[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 |        message.data = {x1, y1, theta, vx, vy, omega, speed, [01;35m[Kidx[m[K, path.size(),x0, y0};
+      |                                                             [01;35m[K^~~[m[K
+
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:66:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kidx[m[K’ from ‘[01m[Kint[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:80:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(& path)->std::vector<Point2D>::size()[m[K’ from ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 | .data = {x1, y1, theta, vx, vy, omega, speed, idx, [01;35m[Kpath.size()[m[K,x0, y0};
+      |                                                    [01;35m[K~~~~~~~~~^~[m[K
+
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:80:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[K(& path)->std::vector<Point2D>::size()[m[K’ from ‘[01m[Kstd::vector<Point2D>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:83:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kx0[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 | .data = {x1, y1, theta, vx, vy, omega, speed, idx, path.size(),[01;35m[Kx0[m[K, y0};
+      |                                                                [01;35m[K^~[m[K
+
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:83:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Kx0[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:87:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ky0[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+  359 | .data = {x1, y1, theta, vx, vy, omega, speed, idx, path.size(),x0, [01;35m[Ky0[m[K};
+      |                                                                    [01;35m[K^~[m[K
+
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:359:87:[m[K [01;35m[Kwarning: [m[Knarrowing conversion of ‘[01m[Ky0[m[K’ from ‘[01m[Kdouble[m[K’ to ‘[01m[Kfloat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wnarrowing-Wnarrowing]8;;[m[K]
+[01m[K/home/archit/DecisionModule/src/o2/src/main2.cpp:300:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  300 |             double [01;35m[Kdist[m[K = sqrt((y2 - y1) * (y2 - y1) + (x2 - x1) * (x2 - x1));
+      |                    [01;35m[K^~~~[m[K
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:[m[K In function ‘[01m[Kbool[01;32m[K argParse[m[K(int, char**, double*, optimalPlanner*, planningObjective*, std::string*)[m[K’:
+[01m[K/home/archit/DecisionModule/src/o2/include/PathPlanner.hpp:583:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  583 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K

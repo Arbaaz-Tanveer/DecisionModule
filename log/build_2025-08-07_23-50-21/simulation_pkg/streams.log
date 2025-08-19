@@ -1,0 +1,42 @@
+[0.871s] Invoking command in '/home/archit/DecisionModule/src/simulation_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/archit/DecisionModule/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simulation_pkg build --build-base /home/archit/DecisionModule/build/simulation_pkg/build install --record /home/archit/DecisionModule/build/simulation_pkg/install.log --single-version-externally-managed install_data
+[1.063s] /home/archit/ros2_jazzy_venv/lib/python3.12/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.064s]   warnings.warn(msg)
+[1.180s] running egg_info
+[1.197s] writing ../../build/simulation_pkg/simulation_pkg.egg-info/PKG-INFO
+[1.197s] writing dependency_links to ../../build/simulation_pkg/simulation_pkg.egg-info/dependency_links.txt
+[1.197s] writing entry points to ../../build/simulation_pkg/simulation_pkg.egg-info/entry_points.txt
+[1.197s] writing requirements to ../../build/simulation_pkg/simulation_pkg.egg-info/requires.txt
+[1.197s] writing top-level names to ../../build/simulation_pkg/simulation_pkg.egg-info/top_level.txt
+[1.236s] reading manifest file '../../build/simulation_pkg/simulation_pkg.egg-info/SOURCES.txt'
+[1.237s] writing manifest file '../../build/simulation_pkg/simulation_pkg.egg-info/SOURCES.txt'
+[1.237s] running build
+[1.238s] running build_py
+[1.238s] copying simulation_pkg/heat_maps.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.238s] copying simulation_pkg/linear_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.238s] copying simulation_pkg/joystick_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.238s] copying simulation_pkg/keyboard_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.238s] copying simulation_pkg/kinematic_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.238s] copying simulation_pkg/robot_sim.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.239s] copying simulation_pkg/__init__.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.239s] copying simulation_pkg/decision_making.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.239s] copying simulation_pkg/joystick_reader.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.239s] copying simulation_pkg/multi_robot_kinematic_controller.py -> /home/archit/DecisionModule/build/simulation_pkg/build/lib/simulation_pkg
+[1.239s] running install
+[1.241s] running install_lib
+[1.262s] running install_data
+[1.262s] copying resource/simulation_pkg -> /home/archit/DecisionModule/install/simulation_pkg/share/ament_index/resource_index/packages
+[1.262s] copying package.xml -> /home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg
+[1.262s] copying launch/decision.launch.py -> /home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/launch
+[1.262s] running install_egg_info
+[1.281s] removing '/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg-0.0.1-py3.12.egg-info' (and everything under it)
+[1.281s] Copying ../../build/simulation_pkg/simulation_pkg.egg-info to /home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages/simulation_pkg-0.0.1-py3.12.egg-info
+[1.281s] running install_scripts
+[1.320s] Installing bot_simulation script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.320s] Installing decision script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.320s] Installing joystick_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.320s] Installing keyboard_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.320s] Installing kinematic_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.321s] Installing linear_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.321s] Installing multi_robot_kinematic_controller script to /home/archit/DecisionModule/install/simulation_pkg/lib/simulation_pkg
+[1.321s] writing list of installed files to '/home/archit/DecisionModule/build/simulation_pkg/install.log'
+[1.341s] Invoked command in '/home/archit/DecisionModule/src/simulation_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/archit/DecisionModule/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simulation_pkg build --build-base /home/archit/DecisionModule/build/simulation_pkg/build install --record /home/archit/DecisionModule/build/simulation_pkg/install.log --single-version-externally-managed install_data

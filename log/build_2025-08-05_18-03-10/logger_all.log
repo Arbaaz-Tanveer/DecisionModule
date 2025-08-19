@@ -1,0 +1,445 @@
+[0.069s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.069s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7689994c15e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7689995f1220>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7689995f1220>>, mixin_verb=('build',))
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.095s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/archit/DecisionModule'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extensions ['ignore', 'ignore_ament_install']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extension 'ignore'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extension 'ignore_ament_install'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extensions ['colcon_pkg']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extension 'colcon_pkg'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extensions ['colcon_meta']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extension 'colcon_meta'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extensions ['ros']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/o1) by extension 'ros'
+[0.118s] DEBUG:colcon.colcon_core.package_identification:Package 'src/o1' with type 'ros.ament_cmake' and name 'o1'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extension 'ignore'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extension 'ignore_ament_install'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extensions ['colcon_pkg']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extension 'colcon_pkg'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extensions ['colcon_meta']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extension 'colcon_meta'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extensions ['ros']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/o2) by extension 'ros'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'src/o2' with type 'ros.ament_cmake' and name 'o2'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o3) by extension 'ros'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'src/o3' with type 'ros.ament_cmake' and name 'o3'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/o4) by extension 'ros'
+[0.120s] DEBUG:colcon.colcon_core.package_identification:Package 'src/o4' with type 'ros.ament_cmake' and name 'o4'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extensions ['ignore', 'ignore_ament_install']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extension 'ignore'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extension 'ignore_ament_install'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extensions ['colcon_pkg']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extension 'colcon_pkg'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extensions ['colcon_meta']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extension 'colcon_meta'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extensions ['ros']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/o5) by extension 'ros'
+[0.120s] DEBUG:colcon.colcon_core.package_identification:Package 'src/o5' with type 'ros.ament_cmake' and name 'o5'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extension 'ignore'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extension 'ignore_ament_install'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extensions ['colcon_pkg']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extension 'colcon_pkg'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extensions ['colcon_meta']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extension 'colcon_meta'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extensions ['ros']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation_pkg) by extension 'ros'
+[0.123s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simulation_pkg' with type 'ros.ament_python' and name 'simulation_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.123s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.123s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.123s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.123s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.144s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.144s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_args' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_target' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_clean_cache' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_clean_first' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'cmake_force_configure' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'ament_cmake_args' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'catkin_cmake_args' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o1' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.146s] DEBUG:colcon.colcon_core.verb:Building package 'o1' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/o1', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/o1', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/o1', 'symlink_install': False, 'test_result_base': None}
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_args' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_target' from command line to 'None'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_clean_first' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'cmake_force_configure' from command line to 'False'
+[0.146s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'ament_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.147s] DEBUG:colcon.colcon_core.verb:Building package 'o2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/o2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/o2', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/o2', 'symlink_install': False, 'test_result_base': None}
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_target' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_clean_cache' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_clean_first' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'cmake_force_configure' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'ament_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'catkin_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.147s] DEBUG:colcon.colcon_core.verb:Building package 'o3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/o3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/o3', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/o3', 'symlink_install': False, 'test_result_base': None}
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_target' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_clean_cache' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_clean_first' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'cmake_force_configure' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'ament_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'catkin_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o4' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.147s] DEBUG:colcon.colcon_core.verb:Building package 'o4' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/o4', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/o4', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/o4', 'symlink_install': False, 'test_result_base': None}
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_target' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_clean_cache' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_clean_first' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'cmake_force_configure' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'ament_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'catkin_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'o5' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.147s] DEBUG:colcon.colcon_core.verb:Building package 'o5' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/o5', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/o5', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/o5', 'symlink_install': False, 'test_result_base': None}
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_target' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.147s] Level 5:colcon.colcon_core.verb:set package 'simulation_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.148s] DEBUG:colcon.colcon_core.verb:Building package 'simulation_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/archit/DecisionModule/build/simulation_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/archit/DecisionModule/install/simulation_pkg', 'merge_install': False, 'path': '/home/archit/DecisionModule/src/simulation_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.148s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.148s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.148s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/archit/DecisionModule/src/o1' with build type 'ament_cmake'
+[0.148s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/archit/DecisionModule/src/o1'
+[0.151s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.151s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.151s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.152s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/archit/DecisionModule/src/o2' with build type 'ament_cmake'
+[0.152s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/archit/DecisionModule/src/o2'
+[0.152s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.152s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.153s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/archit/DecisionModule/src/o3' with build type 'ament_cmake'
+[0.153s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/archit/DecisionModule/src/o3'
+[0.153s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.153s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.154s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/archit/DecisionModule/src/o4' with build type 'ament_cmake'
+[0.154s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/archit/DecisionModule/src/o4'
+[0.154s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.154s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.155s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/archit/DecisionModule/src/o5' with build type 'ament_cmake'
+[0.155s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/archit/DecisionModule/src/o5'
+[0.155s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.155s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.157s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/archit/DecisionModule/src/simulation_pkg' with build type 'ament_python'
+[0.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('simulation_pkg', 'ament_prefix_path')
+[0.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/ament_prefix_path.ps1'
+[0.160s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/ament_prefix_path.dsv'
+[0.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/ament_prefix_path.sh'
+[0.162s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.162s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.169s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o1 -- -j12 -l12
+[0.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o2 -- -j12 -l12
+[0.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o3': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o3 -- -j12 -l12
+[0.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o4': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o4 -- -j12 -l12
+[0.183s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o5': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o5 -- -j12 -l12
+[0.369s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/archit/DecisionModule/src/simulation_pkg'
+[0.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.369s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.372s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o4' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o4 -- -j12 -l12
+[0.381s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o4': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o4
+[0.382s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o5' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o5 -- -j12 -l12
+[0.385s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o5': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o5
+[0.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o3' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o3 -- -j12 -l12
+[0.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o3': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o3
+[0.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o1 -- -j12 -l12
+[0.395s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o1
+[0.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o2' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --build /home/archit/DecisionModule/build/o2 -- -j12 -l12
+[0.401s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/build/o2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o2
+[0.428s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o4)
+[0.429s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o4' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o4
+[0.432s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4' for CMake module files
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4' for CMake config files
+[0.434s] Level 1:colcon.colcon_core.shell:create_environment_hook('o4', 'cmake_prefix_path')
+[0.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.ps1'
+[0.435s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.dsv'
+[0.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.sh'
+[0.436s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib'
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/bin'
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib/pkgconfig/o4.pc'
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib/python3.12/site-packages'
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/bin'
+[0.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.ps1'
+[0.438s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o4/share/o4/package.dsv'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.sh'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.bash'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.zsh'
+[0.441s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o4/share/colcon-core/packages/o4)
+[0.441s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o4)
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4' for CMake module files
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4' for CMake config files
+[0.442s] Level 1:colcon.colcon_core.shell:create_environment_hook('o4', 'cmake_prefix_path')
+[0.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.ps1'
+[0.442s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.dsv'
+[0.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o4/share/o4/hook/cmake_prefix_path.sh'
+[0.443s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib'
+[0.443s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/bin'
+[0.443s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib/pkgconfig/o4.pc'
+[0.443s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/lib/python3.12/site-packages'
+[0.444s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o4/bin'
+[0.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.ps1'
+[0.444s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o4/share/o4/package.dsv'
+[0.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.sh'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.bash'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o4/share/o4/package.zsh'
+[0.445s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o4/share/colcon-core/packages/o4)
+[0.446s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o3)
+[0.446s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3' for CMake module files
+[0.447s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3' for CMake config files
+[0.447s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o3' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o3
+[0.447s] Level 1:colcon.colcon_core.shell:create_environment_hook('o3', 'cmake_prefix_path')
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.ps1'
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.dsv'
+[0.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.sh'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/bin'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib/pkgconfig/o3.pc'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib/python3.12/site-packages'
+[0.449s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/bin'
+[0.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.ps1'
+[0.449s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o3/share/o3/package.dsv'
+[0.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.sh'
+[0.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.bash'
+[0.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.zsh'
+[0.451s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o3/share/colcon-core/packages/o3)
+[0.451s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o3)
+[0.451s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3' for CMake module files
+[0.452s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3' for CMake config files
+[0.452s] Level 1:colcon.colcon_core.shell:create_environment_hook('o3', 'cmake_prefix_path')
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.ps1'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.dsv'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o3/share/o3/hook/cmake_prefix_path.sh'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/bin'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib/pkgconfig/o3.pc'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/lib/python3.12/site-packages'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o3/bin'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.ps1'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o3/share/o3/package.dsv'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.sh'
+[0.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.bash'
+[0.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o3/share/o3/package.zsh'
+[0.457s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o3/share/colcon-core/packages/o3)
+[0.457s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o1)
+[0.457s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1' for CMake module files
+[0.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o1
+[0.459s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1' for CMake config files
+[0.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('o1', 'cmake_prefix_path')
+[0.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.ps1'
+[0.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.dsv'
+[0.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.sh'
+[0.462s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib'
+[0.462s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/bin'
+[0.462s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib/pkgconfig/o1.pc'
+[0.462s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib/python3.12/site-packages'
+[0.463s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/bin'
+[0.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.ps1'
+[0.464s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o1/share/o1/package.dsv'
+[0.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.sh'
+[0.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.bash'
+[0.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.zsh'
+[0.466s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o1/share/colcon-core/packages/o1)
+[0.466s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o1)
+[0.466s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1' for CMake module files
+[0.467s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1' for CMake config files
+[0.467s] Level 1:colcon.colcon_core.shell:create_environment_hook('o1', 'cmake_prefix_path')
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.ps1'
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.dsv'
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o1/share/o1/hook/cmake_prefix_path.sh'
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib'
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/bin'
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib/pkgconfig/o1.pc'
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/lib/python3.12/site-packages'
+[0.468s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o1/bin'
+[0.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.ps1'
+[0.469s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o1/share/o1/package.dsv'
+[0.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.sh'
+[0.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.bash'
+[0.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o1/share/o1/package.zsh'
+[0.470s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o1/share/colcon-core/packages/o1)
+[0.470s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o2)
+[0.470s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2' for CMake module files
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2' for CMake config files
+[0.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o2' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o2
+[0.471s] Level 1:colcon.colcon_core.shell:create_environment_hook('o2', 'cmake_prefix_path')
+[0.471s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.ps1'
+[0.472s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.dsv'
+[0.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.sh'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/bin'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib/pkgconfig/o2.pc'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib/python3.12/site-packages'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/bin'
+[0.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.ps1'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o2/share/o2/package.dsv'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.sh'
+[0.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.bash'
+[0.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.zsh'
+[0.476s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o2/share/colcon-core/packages/o2)
+[0.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o2)
+[0.476s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2' for CMake module files
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2' for CMake config files
+[0.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('o2', 'cmake_prefix_path')
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.ps1'
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.dsv'
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o2/share/o2/hook/cmake_prefix_path.sh'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/bin'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib/pkgconfig/o2.pc'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/lib/python3.12/site-packages'
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o2/bin'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.ps1'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o2/share/o2/package.dsv'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.sh'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.bash'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o2/share/o2/package.zsh'
+[0.483s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o2/share/colcon-core/packages/o2)
+[0.483s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o5)
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5' for CMake module files
+[0.484s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/build/o5' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/cmake --install /home/archit/DecisionModule/build/o5
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5' for CMake config files
+[0.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('o5', 'cmake_prefix_path')
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.ps1'
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.dsv'
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.sh'
+[0.488s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib'
+[0.488s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/bin'
+[0.488s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib/pkgconfig/o5.pc'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib/python3.12/site-packages'
+[0.489s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/bin'
+[0.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.ps1'
+[0.490s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o5/share/o5/package.dsv'
+[0.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.sh'
+[0.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.bash'
+[0.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.zsh'
+[0.493s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o5/share/colcon-core/packages/o5)
+[0.493s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(o5)
+[0.493s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5' for CMake module files
+[0.494s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5' for CMake config files
+[0.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('o5', 'cmake_prefix_path')
+[0.494s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.ps1'
+[0.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.dsv'
+[0.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/o5/share/o5/hook/cmake_prefix_path.sh'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/bin'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib/pkgconfig/o5.pc'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/lib/python3.12/site-packages'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/o5/bin'
+[0.496s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.ps1'
+[0.497s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/o5/share/o5/package.dsv'
+[0.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.sh'
+[0.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.bash'
+[0.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/o5/share/o5/package.zsh'
+[0.499s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/o5/share/colcon-core/packages/o5)
+[0.859s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/archit/DecisionModule/src/simulation_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/archit/DecisionModule/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simulation_pkg build --build-base /home/archit/DecisionModule/build/simulation_pkg/build install --record /home/archit/DecisionModule/build/simulation_pkg/install.log --single-version-externally-managed install_data
+[1.106s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg' for CMake module files
+[1.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/archit/DecisionModule/src/simulation_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2_jazzy_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/archit/DecisionModule/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2_jazzy_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simulation_pkg build --build-base /home/archit/DecisionModule/build/simulation_pkg/build install --record /home/archit/DecisionModule/build/simulation_pkg/install.log --single-version-externally-managed install_data
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg' for CMake config files
+[1.108s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg/lib'
+[1.108s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg/bin'
+[1.108s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg/lib/pkgconfig/simulation_pkg.pc'
+[1.108s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg/lib/python3.12/site-packages'
+[1.108s] Level 1:colcon.colcon_core.shell:create_environment_hook('simulation_pkg', 'pythonpath')
+[1.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/pythonpath.ps1'
+[1.110s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/pythonpath.dsv'
+[1.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/hook/pythonpath.sh'
+[1.111s] Level 1:colcon.colcon_core.environment:checking '/home/archit/DecisionModule/install/simulation_pkg/bin'
+[1.111s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simulation_pkg)
+[1.112s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/package.ps1'
+[1.113s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/package.dsv'
+[1.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/package.sh'
+[1.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/package.bash'
+[1.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/archit/DecisionModule/install/simulation_pkg/share/simulation_pkg/package.zsh'
+[1.115s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/archit/DecisionModule/install/simulation_pkg/share/colcon-core/packages/simulation_pkg)
+[1.116s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.116s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.116s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.116s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.127s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.151s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.152s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/archit/DecisionModule/install/local_setup.ps1'
+[1.155s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/archit/DecisionModule/install/_local_setup_util_ps1.py'
+[1.158s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/archit/DecisionModule/install/setup.ps1'
+[1.160s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/archit/DecisionModule/install/local_setup.sh'
+[1.161s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/archit/DecisionModule/install/_local_setup_util_sh.py'
+[1.162s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/archit/DecisionModule/install/setup.sh'
+[1.166s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/archit/DecisionModule/install/local_setup.bash'
+[1.167s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/archit/DecisionModule/install/setup.bash'
+[1.168s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/archit/DecisionModule/install/local_setup.zsh'
+[1.169s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/archit/DecisionModule/install/setup.zsh'

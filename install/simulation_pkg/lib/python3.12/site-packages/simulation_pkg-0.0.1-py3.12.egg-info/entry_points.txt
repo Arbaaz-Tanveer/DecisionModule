@@ -1,0 +1,8 @@
+[console_scripts]
+bot_simulation = simulation_pkg.robot_sim:main
+decision = simulation_pkg.decision_making:main
+joystick_controller = simulation_pkg.joystick_controller:main
+keyboard_controller = simulation_pkg.keyboard_controller:main
+kinematic_controller = simulation_pkg.kinematic_controller:main
+linear_controller = simulation_pkg.linear_controller:main
+multi_robot_kinematic_controller = simulation_pkg.multi_robot_kinematic_controller:main
